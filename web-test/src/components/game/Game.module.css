@@ -1,0 +1,22 @@
+/* Main colors
+Aqua -  rgb(14, 230, 230); 
+*/
+
+
+.gameContainer {
+  background-color: rgb(14, 230, 230);
+    width: 100%;
+    height: 25vw;
+    margin-top: 2rem;
+    display: flex;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+}
+.gameContainer > span{
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-family: 'Courier New', monospace;
+    text-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    align-self: center;
+    position: absolute;
+}
